@@ -400,10 +400,19 @@
             : (t==='vp')   ? (window.VOCAB.verbsWithPrep || null)
             : null;
     if(!src) return;
+    var filterSub = (state.level === 'B1' && state.sub && state.sub !== 'all');
     for(var k in src){
       if(!src.hasOwnProperty(k)) continue;
+      var arr = src[k], n = arr.length;
+      if(filterSub){
+        n = 0;
+        for(var ai=0; ai<arr.length; ai++){
+          if((arr[ai].sub || '1.1') === state.sub) n++;
+        }
+        if(n === 0) continue;
+      }
       var o = document.createElement('option');
-      o.value = k; o.textContent = k + ' (' + src[k].length + ')';
+      o.value = k; o.textContent = k + ' (' + n + ')';
       sel.appendChild(o);
     }
   }
@@ -727,6 +736,7 @@
       var kids = seg.getElementsByTagName('button');
       for(var i=0;i<kids.length;i++) kids[i].classList.remove('on');
       btn.classList.add('on');
+      loadCategoryOptions();
       diag('B1 sub → ' + v);
     } catch(e){ diag('ERR pickSub: ' + e.message); }
   };
