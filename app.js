@@ -20,7 +20,7 @@
   }
   var GENDER_ARTICLE = {m:'der', f:'die', n:'das', p:'die'};
   var GENDER_CLASS   = {m:'gen-m', f:'gen-f', n:'gen-n', p:'gen-p'};
-  var state = { pool: [], used: [], current: null, revealed: false, direction: 'de', level: 'B1' };
+  var state = { pool: [], used: [], current: null, revealed: false, direction: 'de', level: 'B1', sub: 'all' };
 
   // ----- "All levels" view: merge logic --------------------------------
   // When the user picks the "All" level, the per-level VOCAB objects are
@@ -411,6 +411,18 @@
     var o = {}; for(var p in w) if(w.hasOwnProperty(p)) o[p] = w[p];
     o._kind = kind; if(cat) o._cat = cat; return o;
   }
+  // B1-sublevel filter. Entries without `sub` default to "1.1" (the
+  // entire pre-sublevel B1 cohort). Only applied when level === 'B1';
+  // for A1/A2/All this is a no-op.
+  function applySub(words){
+    if(state.level !== 'B1' || !state.sub || state.sub === 'all') return words;
+    var out = [], i;
+    for(i=0; i<words.length; i++){
+      var s = words[i].sub || '1.1';
+      if(s === state.sub) out.push(words[i]);
+    }
+    return out;
+  }
   function buildPool(){
     var t = $('type').value, words = [], k, i, arr;
     if(t==='noun'){
@@ -436,7 +448,7 @@
       arr = (window.VOCAB.verbsWithPrep && window.VOCAB.verbsWithPrep[$('cat').value]) || [];
       for(i=0;i<arr.length;i++) words.push(copy(arr[i],'verb'));
     }
-    state.pool = shuffle(words); state.used = [];
+    state.pool = shuffle(applySub(words)); state.used = [];
   }
   function pickNext(){
     if(state.pool.length === 0){
@@ -665,6 +677,20 @@
       var kids = seg.getElementsByTagName('button');
       for(var i=0;i<kids.length;i++) kids[i].classList.remove('on');
       btn.classList.add('on');
+      // Sublevel pills visible only for B1. Reset to "all" when leaving B1
+      // so returning later doesn't resurrect a stale filter.
+      var subWrap = $('subWrap');
+      if(subWrap){
+        subWrap.style.display = (lvl === 'B1') ? '' : 'none';
+        if(lvl !== 'B1') state.sub = 'all';
+        var subSeg = $('sub');
+        if(subSeg){
+          var subBtns = subSeg.getElementsByTagName('button');
+          for(var si=0; si<subBtns.length; si++){
+            subBtns[si].classList.toggle('on', subBtns[si].dataset.s === state.sub);
+          }
+        }
+      }
       // Show "Adj & Adv (by category)" and "Verbs with prepositions"
       // options only for All level — they merge across A1/A2/B1.
       var typeEl = $('type');
@@ -692,6 +718,17 @@
   window.App.changeType = function(){
     try { diag('type → ' + $('type').value); loadCategoryOptions(); }
     catch(e){ diag('ERR changeType: ' + e.message); }
+  };
+  window.App.pickSub = function(btn){
+    try {
+      var v = (btn && btn.dataset && btn.dataset.s) || 'all';
+      state.sub = v;
+      var seg = $('sub');
+      var kids = seg.getElementsByTagName('button');
+      for(var i=0;i<kids.length;i++) kids[i].classList.remove('on');
+      btn.classList.add('on');
+      diag('B1 sub → ' + v);
+    } catch(e){ diag('ERR pickSub: ' + e.message); }
   };
   window.App.pickDir = function(btn){
     try {
@@ -781,6 +818,11 @@
       if(vps) for(var kvp in vps) if(vps.hasOwnProperty(kvp))
         groups.push({name:kvp, words:vps[kvp]});
     }
+    if(state.level === 'B1' && state.sub && state.sub !== 'all'){
+      for(var gi=0; gi<groups.length; gi++){
+        groups[gi] = {name:groups[gi].name, words:applySub(groups[gi].words)};
+      }
+    }
     return {kind:kind, groups:groups};
   }
 
@@ -866,6 +908,13 @@
   var _lvlBtns = $('lvl').getElementsByTagName('button');
   for(var _li=0; _li<_lvlBtns.length; _li++){
     (function(b){ bind(b, 'click', function(){ App.pickLevel(b); }); })(_lvlBtns[_li]);
+  }
+  var _subEl = $('sub');
+  if(_subEl){
+    var _subBtns = _subEl.getElementsByTagName('button');
+    for(var _si=0; _si<_subBtns.length; _si++){
+      (function(b){ bind(b, 'click', function(){ App.pickSub(b); }); })(_subBtns[_si]);
+    }
   }
   var _dirBtns = $('dir').getElementsByTagName('button');
   for(var _di=0; _di<_dirBtns.length; _di++){

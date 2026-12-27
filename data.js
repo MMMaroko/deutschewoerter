@@ -2106,4 +2106,4 @@ adverbs: [
 }; /* end VOCAB_LEVELS */
 
 window.VOCAB = window.VOCAB_LEVELS.B1;  // default level
-window.VOCAB_VERSION = "2026-08-03";
+window.VOCAB_VERSION = "2026-12-27";
