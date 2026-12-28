@@ -111,7 +111,18 @@
     'mit·laufen':'Movement & Physical','locker·lassen':'Work & Daily Actions',
     // ---- B1 batch 13 separable verbs ----
     'zu·wandern':'Movement & Physical','mit·erleben':'Mind & Perception',
-    'an·streben':'Work & Daily Actions','dar·stellen':'Communication & Social'
+    'an·streben':'Work & Daily Actions','dar·stellen':'Communication & Social',
+    // ---- B1.2 batch 1 separable verbs ----
+    'bei·tragen':'Work & Daily Actions','ein·beziehen':'Work & Daily Actions',
+    'ab·brechen':'Work & Daily Actions','ein·gehen':'Communication & Social',
+    'aus·gleichen':'Work & Daily Actions','an·lächeln':'Communication & Social',
+    'los·lassen':'Movement & Physical','nieder·lassen, sich':'Movement & Physical',
+    'schief·laufen':'Work & Daily Actions','hin·legen, sich':'Movement & Physical',
+    'hin·legen':'Movement & Physical','vor·machen':'Communication & Social',
+    'ein·reichen':'Work & Daily Actions','ein·schenken':'Work & Daily Actions',
+    'nach·schenken':'Work & Daily Actions','an·sprechen':'Communication & Social',
+    'aus·stechen':'Work & Daily Actions','ab·wechseln, sich':'Work & Daily Actions',
+    'nach·würzen':'Work & Daily Actions'
     // (All others fall through to "Work & Daily Actions" as default.)
   };
 
@@ -211,6 +222,11 @@
     'ungemütlich':'Quality & Evaluation','erstaunlich':'Quality & Evaluation',
     'langlebig':'Quality & Evaluation','riesig':'Appearance & Physical',
     'damalig':'Time & Sequence',
+    'ähnlich':'Quality & Evaluation','geeignet':'Quality & Evaluation',
+    'geschäftlich':'Quality & Evaluation','nervig':'Quality & Evaluation',
+    'verbreitetste':'Degree & Quantity','begabt':'Character & Personality',
+    'gierig':'Character & Personality','verzweifelt':'Emotions & Mood',
+    'übel':'State & Condition','verurteilt':'State & Condition',
     // State & Condition
     'gesund':'State & Condition','krank':'State & Condition',
     'leer':'State & Condition','voll':'State & Condition',
@@ -250,6 +266,9 @@
     'zugleich':'Time & Sequence','neulich':'Time & Sequence',
     'derzeit':'Time & Sequence','zunächst':'Time & Sequence',
     'heuer':'Time & Sequence','gleichzeitig':'Time & Sequence',
+    'augenblicklich':'Time & Sequence','hinterher':'Time & Sequence',
+    'nachher':'Time & Sequence','im Voraus':'Time & Sequence',
+    'eher':'Degree & Quantity',
     // Place & Direction
     'weit, fern':'Place & Direction','nah(e)':'Place & Direction',
     'zurück':'Place & Direction','draußen':'Place & Direction',

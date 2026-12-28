@@ -1,5 +1,5 @@
 // Service worker - cache app shell for full offline use
-const CACHE = 'devocab-v38';
+const CACHE = 'devocab-v41';
 const ASSETS = [
   './',
   './index.html',

@@ -1821,7 +1821,16 @@ nouns: {
     {de:"Redewendung",g:"f",pl:"-en",sk:"fráza, ustálený výraz",en:"phrase, idiom",xtra:true},
     {de:"Unsinn",g:"m",pl:"—",sk:"nezmysel",en:"nonsense, absurdity"},
     {de:"Entscheidung",g:"f",pl:"-en",sk:"rozhodnutie",en:"decision, choice"},
-    {de:"Andrang",g:"m",pl:"—",sk:"nával",en:"rush, influx",xtra:true}
+    {de:"Andrang",g:"m",pl:"—",sk:"nával",en:"rush, influx",xtra:true},
+    {de:"Beziehung",g:"f",pl:"-en",sk:"vzťah",en:"relationship",sub:"1.2"},
+    {de:"Reihenfolge",g:"f",pl:"-n",sk:"poradie, sled",en:"order, sequence",sub:"1.2"},
+    {de:"Eigenschaft",g:"f",pl:"-en",sk:"vlastnosť",en:"characteristic, trait",sub:"1.2"},
+    {de:"Versuch",g:"m",pl:"-e",sk:"pokus",en:"attempt",sub:"1.2"},
+    {de:"Vorliebe",g:"f",pl:"-n",sk:"obľuba, preferencia",en:"liking, preference",sub:"1.2"},
+    {de:"Umstand",g:"m",pl:"-¨e",sk:"okolnosť",en:"circumstance",sub:"1.2"},
+    {de:"Unterbewusstsein",g:"n",pl:"—",sk:"podvedomie",en:"subconscious",sub:"1.2"},
+    {de:"Gastfreundschaft",g:"f",pl:"—",sk:"pohostinnosť",en:"hospitality",sub:"1.2"},
+    {de:"Zeile",g:"f",pl:"-n",sk:"riadok",en:"line (of text)",sub:"1.2"}
   ],
   "Law & Justice": [
     {de:"Beweis",g:"m",pl:"-e",sk:"dôkaz",en:"proof, evidence"},
@@ -1838,7 +1847,9 @@ nouns: {
     {de:"Gewalt",g:"f",pl:"-en",sk:"násilie, moc, sila",en:"violence, power, force"},
     {de:"Aufsicht",g:"f",pl:"-en",sk:"dohľad, dozor",en:"supervision, oversight",xtra:true},
     {de:"Geheimdienst",g:"m",pl:"-e",sk:"tajná služba",en:"secret service",xtra:true},
-    {de:"Gericht",g:"n",pl:"-e",sk:"súd",en:"court, tribunal"}
+    {de:"Gericht",g:"n",pl:"-e",sk:"súd",en:"court, tribunal"},
+    {de:"Haftung",g:"f",pl:"-en",sk:"záruka, ručenie",en:"liability",sub:"1.2"},
+    {de:"Vorladung",g:"f",pl:"-en",sk:"predvolanie",en:"summons, subpoena",sub:"1.2"}
   ],
   "Documents & Records": [
     {de:"Unterlagen",g:"f",pl:"-",sk:"podklady",en:"documentation"},
@@ -1869,7 +1880,10 @@ nouns: {
     {de:"Einrichtung",g:"f",pl:"-en",sk:"inštitúcia",en:"institution"},
     {de:"Gesundheitswesen",g:"n",pl:"=",sk:"zdravotnícky systém",en:"healthcare system"},
     {de:"Feigling",g:"m",pl:"-e",sk:"zbabelec",en:"coward",xtra:true},
-    {de:"Verwandte",g:"m",pl:"-n",sk:"príbuzný",en:"relative"}
+    {de:"Verwandte",g:"m",pl:"-n",sk:"príbuzný",en:"relative"},
+    {de:"Feind",g:"m",pl:"-e",sk:"nepriateľ",en:"enemy, foe",sub:"1.2"},
+    {de:"Fürst",g:"m",pl:"-en",sk:"knieža",en:"prince (sovereign)",sub:"1.2"},
+    {de:"Großherzog",g:"m",pl:"-¨e",sk:"veľkovojvoda",en:"grand duke",sub:"1.2"}
   ],
   "Objects": [
     {de:"Kopfhörer",g:"m",pl:"=",sk:"slúchadlá",en:"headphones"},
@@ -1885,7 +1899,13 @@ nouns: {
     {de:"Eimer",g:"m",pl:"=",sk:"vedro",en:"bucket"},
     {de:"Leuchtturm",g:"m",pl:"-¨e",sk:"maják",en:"lighthouse"},
     {de:"Stahl",g:"m",pl:"—",sk:"oceľ",en:"steel"},
-    {de:"Löschfahrzeug",g:"n",pl:"-e",sk:"hasičské auto",en:"fire truck"}
+    {de:"Löschfahrzeug",g:"n",pl:"-e",sk:"hasičské auto",en:"fire truck"},
+    {de:"Roller",g:"m",pl:"=",sk:"kolobežka",en:"scooter",sub:"1.2"},
+    {de:"Brettspiel",g:"n",pl:"-e",sk:"spoločenská hra",en:"board game",sub:"1.2"},
+    {de:"Käfig",g:"m",pl:"-e",sk:"klietka",en:"cage",sub:"1.2"},
+    {de:"Stäbchen",g:"n",pl:"=",sk:"palička",en:"chopstick",sub:"1.2"},
+    {de:"Zahnrad",g:"n",pl:"-¨er",sk:"ozubené koleso",en:"cogwheel",sub:"1.2"},
+    {de:"Blech",g:"n",pl:"-e",sk:"plech",en:"sheet metal, baking tray",sub:"1.2"}
   ],
   "Economy & Work": [
     {de:"Dienstzettel",g:"m",pl:"=",sk:"pracovný výkaz",en:"employment summary",reg:"AT/ÖrD"},
@@ -1919,7 +1939,11 @@ nouns: {
     {de:"Grundstück",g:"n",pl:"-e",sk:"pozemok",en:"parcel, lot"},
     {de:"Einfamilienhaus",g:"n",pl:"-¨er",sk:"rodinný dom",en:"detached house"},
     {de:"Reihenhaus",g:"n",pl:"-¨er",sk:"radový dom",en:"terraced house"},
-    {de:"Wohnblock",g:"m",pl:"-¨e",sk:"bytovka",en:"block of flats"}
+    {de:"Wohnblock",g:"m",pl:"-¨e",sk:"bytovka",en:"block of flats"},
+    {de:"Speisekammer",g:"f",pl:"-n",sk:"špajza",en:"pantry",sub:"1.2"},
+    {de:"Wasserhahn",g:"m",pl:"-¨e",sk:"vodovodný kohútik",en:"faucet, tap",sub:"1.2"},
+    {de:"Wasserleitung",g:"f",pl:"-en",sk:"vodovodné potrubie",en:"water pipe",sub:"1.2"},
+    {de:"Leitungswasser",g:"n",pl:"—",sk:"voda z vodovodu",en:"tap water",sub:"1.2"}
   ],
   "Actions & Events": [
     {de:"Abenteuer",g:"n",pl:"=",sk:"dobrodružstvo, aféra",en:"adventure, affair"},
@@ -1936,7 +1960,29 @@ nouns: {
     {de:"Auslöser",g:"m",pl:"=",sk:"spúšť, spínač",en:"trigger",xtra:true},
     {de:"Wettkampf",g:"m",pl:"-¨e",sk:"súťaž",en:"competition (sport)",xtra:true},
     {de:"Jagd",g:"f",pl:"-en",sk:"poľovačka, honba",en:"chase, hunt",xtra:true},
-    {de:"Besatzung",g:"f",pl:"-en",sk:"okupácia, posádka",en:"occupation, crew"}
+    {de:"Besatzung",g:"f",pl:"-en",sk:"okupácia, posádka",en:"occupation, crew"},
+    {de:"Rennen",g:"n",pl:"=",sk:"preteky",en:"race",sub:"1.2"}
+  ],
+  "Nature": [
+    {de:"Pilz",g:"m",pl:"-e",sk:"huba",en:"mushroom",sub:"1.2"},
+    {de:"Welpe",g:"m",pl:"-n",sk:"šteňa",en:"puppy",sub:"1.2"},
+    {de:"Weizen",g:"m",pl:"—",sk:"pšenica",en:"wheat",sub:"1.2"},
+    {de:"Gelse",g:"f",pl:"-n",sk:"komár",en:"mosquito",reg:"AT/ÖrD",sub:"1.2"}
+  ],
+  "Body & Medicine": [
+    {de:"Träne",g:"f",pl:"-n",sk:"slza",en:"tear",sub:"1.2"},
+    {de:"Stirn",g:"f",pl:"-en",sk:"čelo",en:"forehead",sub:"1.2"},
+    {de:"Abwehrkraft",g:"f",pl:"-¨e",sk:"imunita, obranyschopnosť",en:"immunity, defences",sub:"1.2"},
+    {de:"(Blut)kreislauf",g:"m",pl:"-¨e",sk:"(krvný) obeh",en:"(blood) circulation",sub:"1.2"},
+    {de:"Windpocken",g:"f",pl:"-",sk:"ovčie kiahne",en:"chickenpox",sub:"1.2"},
+    {de:"Unverträglichkeit",g:"f",pl:"-en",sk:"intolerancia",en:"intolerance",sub:"1.2"},
+    {de:"Wohlbefinden",g:"n",pl:"—",sk:"pohoda",en:"well-being",sub:"1.2"}
+  ],
+  "Food & Dining": [
+    {de:"Lebkuchen",g:"m",pl:"=",sk:"perník",en:"gingerbread",sub:"1.2"},
+    {de:"Mehlspeise",g:"f",pl:"-n",sk:"múčnik, zákusok",en:"sweet pastry, dessert",reg:"AT/ÖrD",sub:"1.2"},
+    {de:"Confiserie",g:"f",pl:"-n",sk:"cukráreň",en:"confectionery",sub:"1.2"},
+    {de:"Wirtshaus",g:"n",pl:"-¨er",sk:"hostinec, krčma",en:"pub, inn",sub:"1.2"}
   ],
   "Miscellaneous": [
     {de:"Absatz",g:"m",pl:"-¨e",sk:"opätok, odsek",en:"heel, paragraph"},
@@ -1948,7 +1994,9 @@ nouns: {
     {de:"Zusatzstoff",g:"m",pl:"-e",sk:"prímes, prísada",en:"additive"},
     {de:"Äquator",g:"m",pl:"-en",sk:"rovník",en:"equator"},
     {de:"Pranke",g:"f",pl:"-n",sk:"laba",en:"paw"},
-    {de:"Eiweiß",g:"n",pl:"-e",sk:"bielkovina, vaječný bielok",en:"protein, egg white",xtra:true}
+    {de:"Eiweiß",g:"n",pl:"-e",sk:"bielkovina, vaječný bielok",en:"protein, egg white",xtra:true},
+    {de:"Kreis",g:"m",pl:"-e",sk:"kruh",en:"circle",sub:"1.2"},
+    {de:"Gang",g:"m",pl:"-¨e",sk:"chod, chodba, prevod",en:"course, corridor, gear",sub:"1.2"}
   ]
 },
 verbs: {
@@ -1985,7 +2033,13 @@ verbs: {
     {de:"beeindrucken",p2:"h. beeindruckt",sk:"zapôsobiť, urobiť dojem",en:"to impress"},
     {de:"begeistern",p2:"h. begeistert",sk:"nadchnúť",en:"to excite, inspire",xtra:true},
     {de:"berichten",p2:"h. berichtet",sk:"oznámiť, referovať",en:"to report, inform",prep:"über + Akk"},
-    {de:"prägen",p2:"h. geprägt",sk:"formovať, ovplyvniť",en:"to shape, mold, influence",xtra:true}
+    {de:"prägen",p2:"h. geprägt",sk:"formovať, ovplyvniť",en:"to shape, mold, influence",xtra:true},
+    {de:"beachten",p2:"h. beachtet",sk:"dbať, rešpektovať",en:"to pay attention to, observe",sub:"1.2"},
+    {de:"berücksichtigen",p2:"h. berücksichtigt",sk:"zohľadniť, prihliadnuť",en:"to consider, take into account",sub:"1.2"},
+    {de:"beurteilen",p2:"h. beurteilt",sk:"posúdiť",en:"to assess, judge",sub:"1.2"},
+    {de:"entsprechen",p2:"h. entsprochen",sk:"zodpovedať (čomu)",en:"to correspond to",prep:"jdm.",sub:"1.2"},
+    {de:"gewöhnen, sich",p2:"h. gewöhnt",sk:"zvyknúť si",en:"to get used to",prep:"an + Akk",sub:"1.2"},
+    {de:"weinen",p2:"h. geweint",sk:"plakať",en:"to cry",sub:"1.2"}
   ],
   "Movement & Physical": [
     {de:"ohrfeigen",p2:"h. geohrfeigt",sk:"fackať",en:"to slap"},
@@ -1996,7 +2050,17 @@ verbs: {
     {de:"begegnen",p2:"s. begegnet",sk:"stretnúť, natrafiť",en:"to encounter, meet",prep:"jdm.",xtra:true},
     {de:"widersetzen, sich",p2:"h. widersetzt",sk:"vzoprieť sa, odporovať",en:"to defy, oppose, resist",prep:"jdm.",xtra:true},
     {de:"funkeln",p2:"h. gefunkelt",sk:"iskriť, trblietať sa",en:"to sparkle, twinkle",xtra:true},
-    {de:"schleifen",p2:"h. geschliffen",sk:"brúsiť, leštiť",en:"to grind, polish",xtra:true}
+    {de:"schleifen",p2:"h. geschliffen",sk:"brúsiť, leštiť",en:"to grind, polish",xtra:true},
+    {de:"fassen",p2:"h. gefasst",sk:"chytiť, uchopiť",en:"to grasp, seize",sub:"1.2"},
+    {de:"fließen",p2:"s. geflossen",sk:"tiecť, plynúť",en:"to flow",sub:"1.2"},
+    {de:"strömen",p2:"s. geströmt",sk:"prúdiť, valiť sa",en:"to stream, pour",sub:"1.2"},
+    {de:"reiten",p2:"s. geritten",sk:"jazdiť (na koni)",en:"to ride (a horse)",sub:"1.2"},
+    {de:"pflücken",p2:"h. gepflückt",sk:"trhať, oberať",en:"to pick, pluck",sub:"1.2"},
+    {de:"würfeln",p2:"h. gewürfelt",sk:"hádzať kockou",en:"to roll the dice",sub:"1.2"},
+    {de:"verdecken",p2:"h. verdeckt",sk:"zakryť",en:"to conceal, cover",sub:"1.2"},
+    {de:"bellen",p2:"h. gebellt",sk:"brechať, štekať",en:"to bark",sub:"1.2"},
+    {de:"schmatzen",p2:"h. geschmatzt",sk:"mľaskať",en:"to smack one's lips, eat noisily",sub:"1.2"},
+    {de:"übergeben, sich",p2:"h. übergeben",sk:"vracať, zvracať",en:"to vomit",sub:"1.2"}
   ],
   "Work & Daily Actions": [
     {de:"wecken",p2:"h. geweckt",sk:"prebudiť, zobudiť",en:"to wake (up)"},
@@ -2014,7 +2078,14 @@ verbs: {
     {de:"gelingen",p2:"s. gelungen",sk:"podariť sa",en:"to succeed",prep:"jdm.",xtra:true},
     {de:"besetzen",p2:"h. besetzt",sk:"obsadiť",en:"to occupy"},
     {de:"verzögern",p2:"h. verzögert",sk:"oneskoriť, odďaľovať",en:"to delay, postpone, stall",xtra:true},
-    {de:"beschlagnahmen",p2:"h. beschlagnahmt",sk:"zabaviť, zhabať",en:"to confiscate, seize",xtra:true}
+    {de:"beschlagnahmen",p2:"h. beschlagnahmt",sk:"zabaviť, zhabať",en:"to confiscate, seize",xtra:true},
+    {de:"bewirten",p2:"h. bewirtet",sk:"pohostiť",en:"to host, serve (guests)",sub:"1.2"},
+    {de:"erfüllen",p2:"h. erfüllt",sk:"splniť, naplniť",en:"to fulfil, meet",sub:"1.2"},
+    {de:"erläutern",p2:"h. erläutert",sk:"vysvetliť, objasniť",en:"to explain, elaborate",sub:"1.2"},
+    {de:"erziehen",p2:"h. erzogen",sk:"vychovávať",en:"to bring up, raise",sub:"1.2"},
+    {de:"plaudern",p2:"h. geplaudert",sk:"zhovárať sa, klebetiť",en:"to chat",sub:"1.2"},
+    {de:"unterbrechen",p2:"h. unterbrochen",sk:"prerušiť",en:"to interrupt",sub:"1.2"},
+    {de:"verzieren",p2:"h. verziert",sk:"ozdobiť",en:"to decorate",sub:"1.2"}
   ],
   "Separable Verbs": [
     {de:"auf·regen, sich",p2:"h. aufgeregt",sk:"rozčúliť sa",en:"to get upset, get agitated",sep:true,prep:"über + Akk"},
@@ -2046,7 +2117,26 @@ verbs: {
     {de:"zu·wandern",p2:"s. zugewandert",sk:"prisťahovať sa, imigrovať",en:"to immigrate",sep:true,xtra:true},
     {de:"mit·erleben",p2:"h. miterlebt",sk:"zažiť spolu, byť svedkom",en:"to witness, experience",sep:true,xtra:true},
     {de:"an·streben",p2:"h. angestrebt",sk:"usilovať sa, snažiť sa o",en:"to pursue, aim for",sep:true,xtra:true},
-    {de:"dar·stellen",p2:"h. dargestellt",sk:"predstavovať, znázorňovať",en:"to represent, portray",sep:true}
+    {de:"dar·stellen",p2:"h. dargestellt",sk:"predstavovať, znázorňovať",en:"to represent, portray",sep:true},
+    {de:"bei·tragen",p2:"h. beigetragen",sk:"prispieť",en:"to contribute",sep:true,prep:"zu + Dat",sub:"1.2"},
+    {de:"ein·beziehen",p2:"h. einbezogen",sk:"zahrnúť, zapojiť",en:"to include, involve",sep:true,sub:"1.2"},
+    {de:"ab·brechen",p2:"h. abgebrochen",sk:"ukončiť, prerušiť",en:"to break off, abort",sep:true,sub:"1.2"},
+    {de:"ein·gehen",p2:"s. eingegangen",sk:"zaoberať sa, reagovať na",en:"to go into, address",sep:true,prep:"auf + Akk",sub:"1.2"},
+    {de:"aus·gleichen",p2:"h. ausgeglichen",sk:"vyrovnať, vyvážiť",en:"to balance, compensate",sep:true,sub:"1.2"},
+    {de:"an·lächeln",p2:"h. angelächelt",sk:"usmiať sa na",en:"to smile at",sep:true,sub:"1.2"},
+    {de:"los·lassen",p2:"h. losgelassen",sk:"pustiť",en:"to let go",sep:true,sub:"1.2"},
+    {de:"nieder·lassen, sich",p2:"h. niedergelassen",sk:"usadiť sa, založiť (firmu)",en:"to settle, establish oneself",sep:true,prep:"in + Dat",sub:"1.2"},
+    {de:"schief·laufen",p2:"s. schiefgelaufen",sk:"pokaziť sa, zle dopadnúť",en:"to go wrong",sep:true,sub:"1.2"},
+    {de:"hin·legen, sich",p2:"h. hingelegt",sk:"ľahnúť si",en:"to lie down",sep:true,sub:"1.2"},
+    {de:"hin·legen",p2:"h. hingelegt",sk:"položiť",en:"to put down",sep:true,sub:"1.2"},
+    {de:"vor·machen",p2:"h. vorgemacht",sk:"predviesť, oklamať",en:"to demonstrate, fool",sep:true,prep:"jdm.",sub:"1.2"},
+    {de:"ein·reichen",p2:"h. eingereicht",sk:"predložiť, podať",en:"to submit, file",sep:true,sub:"1.2"},
+    {de:"ein·schenken",p2:"h. eingeschenkt",sk:"naliať",en:"to pour (a drink)",sep:true,sub:"1.2"},
+    {de:"nach·schenken",p2:"h. nachgeschenkt",sk:"doliať",en:"to top up, refill",sep:true,sub:"1.2"},
+    {de:"an·sprechen",p2:"h. angesprochen",sk:"osloviť, požiadať",en:"to address, approach",sep:true,prep:"um + Akk",sub:"1.2"},
+    {de:"aus·stechen",p2:"h. ausgestochen",sk:"vykrojiť, vypichnúť",en:"to cut out",sep:true,sub:"1.2"},
+    {de:"ab·wechseln, sich",p2:"h. abgewechselt",sk:"striedať sa",en:"to take turns, alternate",sep:true,prep:"mit + Dat",sub:"1.2"},
+    {de:"nach·würzen",p2:"h. nachgewürzt",sk:"dochutiť",en:"to season (to taste)",sep:true,sub:"1.2"}
   ]
 },
 adjectives: [
@@ -2090,7 +2180,18 @@ adjectives: [
   {de:"ungemütlich",sk:"nepríjemný, nepohodlný",en:"uncomfortable, unpleasant"},
   {de:"erstaunlich",sk:"udivujúci, prekvapivý",en:"amazing, astonishing"},
   {de:"langlebig",sk:"odolný, dlhotrvajúci",en:"durable",xtra:true},
-  {de:"damalig",sk:"vtedajší",en:"former, of that time"}
+  {de:"damalig",sk:"vtedajší",en:"former, of that time"},
+  {de:"ähnlich",sk:"podobný",en:"similar",sub:"1.2"},
+  {de:"begabt",sk:"talentovaný, nadaný",en:"talented, gifted",sub:"1.2"},
+  {de:"geeignet",sk:"vhodný",en:"suitable",sub:"1.2"},
+  {de:"geschäftlich",sk:"pracovný, obchodný",en:"business, business-related",sub:"1.2"},
+  {de:"gierig",sk:"chamtivý",en:"greedy",sub:"1.2"},
+  {de:"nervig",sk:"otravný",en:"annoying",sub:"1.2"},
+  {de:"übel",sk:"odporný, hnusný",en:"unpleasant, nasty",sub:"1.2"},
+  {de:"verbreitetste",sk:"najrozšírenejší",en:"most common",sub:"1.2"},
+  {de:"verurteilt",sk:"odsúdený",en:"convicted",sub:"1.2"},
+  {de:"augenblicklich",sk:"terajší, momentálny",en:"current, momentary",sub:"1.2"},
+  {de:"verzweifelt",sk:"zúfalý",en:"desperate",sub:"1.2"}
 ],
 adverbs: [
   {de:"knapp",sk:"sotva, takmer",en:"barely, scarcely"},
@@ -2099,11 +2200,16 @@ adverbs: [
   {de:"derzeit",sk:"momentálne, v súčasnosti",en:"currently, nowadays"},
   {de:"zunächst",sk:"najprv, spočiatku",en:"initially, at first"},
   {de:"heuer",sk:"tento rok",en:"this year",reg:"AT/ÖrD",xtra:true},
-  {de:"gleichzeitig",sk:"súčasne, zároveň",en:"simultaneously, at the same time"}
+  {de:"gleichzeitig",sk:"súčasne, zároveň",en:"simultaneously, at the same time"},
+  {de:"augenblicklich",sk:"momentálne, okamžite",en:"currently, immediately",sub:"1.2"},
+  {de:"hinterher",sk:"potom, za (niekým)",en:"afterwards, behind",sub:"1.2"},
+  {de:"nachher",sk:"potom, neskôr",en:"later, afterwards",sub:"1.2"},
+  {de:"eher",sk:"skôr, radšej",en:"rather, sooner",sub:"1.2"},
+  {de:"im Voraus",sk:"vopred",en:"in advance",sub:"1.2"}
 ]
 } /* end B1 */
 
 }; /* end VOCAB_LEVELS */
 
 window.VOCAB = window.VOCAB_LEVELS.B1;  // default level
-window.VOCAB_VERSION = "2026-12-27";
+window.VOCAB_VERSION = "2026-12-28";
